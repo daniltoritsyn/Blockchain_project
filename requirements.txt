@@ -1,0 +1,6 @@
+numpy==2.3.5
+pandas==3.0.1
+reportlab==4.4.9
+loguru==0.8.0
+fractal-defi @ https://github.com/Logarithm-Labs/fractal-defi/archive/5a2812054f9fba669c6c829f9d8b4b9ed7cc0586.zip
+
